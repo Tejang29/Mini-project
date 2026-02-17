@@ -1,0 +1,22 @@
+<ul id="users">
+  <li data-role="admin">John</li>
+  <li data-role="user">Alice</li>
+  <li data-role="admin">Mark</li>
+  <li data-role="user">Emma</li>
+</ul>
+const users = document.querySelectorAll('#users li');
+
+let count = 0;
+let adminNames = [];
+
+for (let i = 0; i < users.length; i++) {
+  const role = users[i].getAttribute('data-role');
+
+  if (role === 'admin') {
+    count++;
+    adminNames.push(users[i].textContent);
+  }
+}
+
+console.log("Total admins:", count);
+console.log("Admin names:", adminNames);

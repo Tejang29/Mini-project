@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dom</title>
+</head>
+<body>
+    <div class="ab">
+        <h1>vfds</h1>
+    </div>
+    <script>
+        ument.getElementsByClassName('ab')
+HTMLCollection [div.ab]
+const doc=document.getElementsByClassName('ab')
+undefined
+const doc1 = document.createElement('div') 
+undefined
+doc1.className('ab')
+VM416:1 Uncaught TypeError: doc1.className is not a function
+    at <anonymous>:1:6
+(anonymous) @ VM416:1Understand this error
+doc1.className='ab'
+'ab'
+document.body.appendChild('doc1')
+VM603:1 Uncaught TypeError: Failed to execute 'appendChild' on 'Node': parameter 1 is not of type 'Node'.
+    at <anonymous>:1:15
+(anonymous) @ VM603:1Understand this error
+document.body.appendChild(doc1)
+<div class=​"ab">​</div>​
+cosnsple.log(doc.length)
+VM763:1 Uncaught ReferenceError: cosnsple is not defined
+    at <anonymous>:1:1
+(anonymous) @ VM763:1Understand this error
+consolele.log(doc.length)
+VM824:1 Uncaught ReferenceError: consolele is not defined
+    at <anonymous>:1:1
+(anonymous) @ VM824:1Understand this error
+console.log(doc.length)
+    </script>
+</body>
+</html>

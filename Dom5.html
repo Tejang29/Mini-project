@@ -1,0 +1,14 @@
+<ul id="list">
+  <li class="item">A</li>
+  <li class="item">B</li>
+</ul>
+const items = document.querySelectorAll('.item');
+console.log(items.length); // 2
+
+const newItem = document.createElement('li');
+newItem.textContent = 'C';
+newItem.className = 'item';
+
+document.getElementById('list').appendChild(newItem);
+
+console.log(items.length); // Still 2

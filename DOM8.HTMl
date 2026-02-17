@@ -1,0 +1,25 @@
+<ul id="tasks">
+  <li data-status="completed">Task 1</li>
+  <li data-status="pending">Task 2</li>
+  <li data-status="completed">Task 3</li>
+  <li data-status="pending">Task 4</li>
+</ul>
+const tasks = document.querySelectorAll('#tasks li');
+
+let completedCount = 0;
+
+for (let i = 0; i < tasks.length; i++) {
+  const status = tasks[i].getAttribute('data-status');
+
+  if (status === 'completed') {
+    completedCount++;
+  }
+}
+
+const taskList = document.getElementById('tasks');
+
+if (completedCount > 2) {
+  taskList.style.backgroundColor = 'lightgreen';
+} else {
+  taskList.style.backgroundColor = 'lightcoral';
+}

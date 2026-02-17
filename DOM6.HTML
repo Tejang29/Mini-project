@@ -1,0 +1,11 @@
+const users = document.querySelectorAll('#users li');
+
+for (let i = 0; i < users.length; i++) {
+  const role = users[i].getAttribute('data-role');
+
+  if (role === 'admin') {
+    users[i].style.color = 'red';
+  } else if (role === 'user') {
+    users[i].style.color = 'green';
+  }
+}

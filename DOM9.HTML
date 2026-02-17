@@ -4,3 +4,33 @@
   <li data-price="50" data-category="books">Novel</li>
   <li data-price="1200" data-category="electronics">Phone</li>
 </ul>
+const products = document.querySelectorAll('#products li');
+
+let total = 0;
+
+for (let i = 0; i < products.length; i++) {
+  const category = products[i].getAttribute('data-category');
+  const price = Number(products[i].getAttribute('data-price'));
+
+  if (category === 'electronics') {
+    total += price;
+  }
+}
+
+if (total > 2000) {
+  for (let i = 0; i < products.length; i++) {
+    const category = products[i].getAttribute('data-category');
+
+    if (category === 'electronics') {
+      products[i].style.fontWeight = 'bold';
+    }
+  }
+} else {
+  for (let i = 0; i < products.length; i++) {
+    const category = products[i].getAttribute('data-category');
+
+    if (category === 'books') {
+      products[i].style.fontStyle = 'italic';
+    }
+  }
+}

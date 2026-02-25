@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <ul id="list">
+  <li>Item 1</li>
+  <li>Item 2</li>
+  <li>Item 3</li>
+</ul>
+<!-- <button id="add">Add Item</button> -->
+<script>
+const list = document.getElementById('list');
+
+list.addEventListener('click', function (e) {
+
+  if (e.target.tagName === 'LI') {
+
+    const items = document.querySelectorAll('#list li');
+
+    // If already red → remove and stop
+    if (e.target.style.color === 'red') {
+      e.target.style.color = '';
+      return;
+    }
+
+    // Remove red from all
+    for (let i = 0; i < items.length; i++) {
+      items[i].style.color = '';
+    }
+
+    // Make clicked red
+    e.target.style.color = 'red';
+  }
+
+});
+</script>
+</body>
+</html>

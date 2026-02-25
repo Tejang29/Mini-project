@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="outer" style="padding:30px; background:lightblue;">
+  Outer
+  <div id="inner" style="padding:30px; background:lightcoral;">
+    Inner
+  </div>
+</div>
+<script>
+    const outer=document.getElementById('outer')
+    const inner=document.getElementById('inner')
+    outer.addEventListener('click',function(){
+        // event.stopPropagation()
+        console.log("outer clicked")
+    })
+    inner.addEventListener('click',function(event){
+        event.stopPropagation()
+        console.log("inner clicked")
+    })
+
+</script>
+</body>
+</html>

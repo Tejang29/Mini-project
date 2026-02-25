@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+  .hidden {
+    display: none;
+  }
+
+  #overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #modal {
+    background: white;
+    padding: 20px;
+  }
+</style>
+</head>
+<body>
+    <button id="open">Open Modal</button>
+<div id="overlay" class="hidden">
+  <div id="modal">
+    <p>This is modal content</p>
+    <button id="insideBtn">Click Inside</button>
+  </div>
+</div>
+<script>
+    const openBtn = document.getElementById('open');
+const overlay = document.getElementById('overlay');
+const modal = document.getElementById('modal');
+
+openBtn.addEventListener('click', function () {
+  overlay.classList.remove('hidden');
+});
+
+overlay.addEventListener('click', function () {
+  overlay.classList.add('hidden');
+});
+
+modal.addEventListener('click', function (e) {
+  e.stopPropagation();
+});
+</script>
+
+
+</body>
+</html>
